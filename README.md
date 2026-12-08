@@ -5,7 +5,7 @@ My name is Teemu, and I'm a IT student at metropolia Finland. Interested in tech
 - 🌱 I’m currently learning Electronics,  Raspberry Pi pico, Python
 - 🤔 I’m looking for help with art/music for my game
 
-Links to game projects are in profile
+Links to game projects are in profile. 
 my commits are not showing up before I merged my accounts D:
 <!--
 **TeemuLintula/TeemuLintula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
